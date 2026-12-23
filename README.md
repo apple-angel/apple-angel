@@ -1,4 +1,5 @@
-<img width="2048" height="154" alt="image" src="https://github.com/user-attachments/assets/0c0aea3a-03b6-4ffe-b3f5-73bacec3167b" />
+<img width="2048" height="154" alt="image" src="https://github.com/user-attachments/assets/4cfa6d8e-58db-40c8-bea5-522f418a0352" />
+
 
 
 #  ! ⸝⸝ greetings .
@@ -25,7 +26,8 @@ ok?ok?okokokokok stream breathe by miss a ok ok ok
 
 remember this is a wipok? ok ok ok im gonna stop now ok farewell
 
-<img width="2048" height="154" alt="image" src="https://github.com/user-attachments/assets/f031b3c1-828a-40bb-85b1-8d7a6c839fd4" />
+<img width="2048" height="154" alt="image" src="https://github.com/user-attachments/assets/3466fbc6-d0db-472c-9657-9d2458482286" />
+
 
 <!--
 **apple-angel/apple-angel** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
