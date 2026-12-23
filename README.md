@@ -1,4 +1,31 @@
-## Hi there 👋
+<img width="2048" height="154" alt="image" src="https://github.com/user-attachments/assets/0c0aea3a-03b6-4ffe-b3f5-73bacec3167b" />
+
+
+#  ! ⸝⸝ greetings .
+
+hihihi my names are exo avery and apple but you can freely call me by my cos
+
+speaking of cosplays im mostly chara which is 99% of the time maybe even 999%
+
+i am le asexual possibly aroace agender and idkwhat my gender preference is idont have time for thatok?ok my preffered pronouns are they/them hym/hyms apple/apples bun/bunnys ok PLS check my pronouns page its linked ok
+
+NO i am not a chara fictkin imprettysure NO im not a chara yumeshipper YES i am a huge chara fan YES i will slime you out if you erase nonbinary rep from chara (also frisk, napstablook, monsterkid and kris)
+
+this is a wip ok? ok ok okok ok ok ok
+
+dni any chara ships dnidnidnidnidni if you have time to read this you had time to read my user thanks ok and also dont kiss me dont kiss me dont dont you dare yhis isnt mew mew kissy cutie even if you arent utdr dont kiss me at all pls
+
+nonsharing knife ii yume softblock me if youre a knife yume too ok ok okokok
+
+if you want to have a convo with me please whisper plspslsplsplslsplspls i might either be offtab or i will feel super akward when talking normally in chat i get stressed super easily and i will not have a great time having small talk imsuper akward
+
+im usually with my chuddy sibling flowey maybe sometiemes with an azzy cosplat sometimes frisk sometimes omega flowey wotever everythign i guess
+
+ok?ok?okokokokok stream breathe by miss a ok ok ok
+
+remember this is a wipok? ok ok ok im gonna stop now ok farewell
+
+<img width="2048" height="154" alt="image" src="https://github.com/user-attachments/assets/f031b3c1-828a-40bb-85b1-8d7a6c839fd4" />
 
 <!--
 **apple-angel/apple-angel** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
