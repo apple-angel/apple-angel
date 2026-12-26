@@ -20,7 +20,7 @@ nonsharing knife ii yume softblock me if youre a knife yume too ok ok okokok
 
 if you want to have a convo with me please whisper plspslsplsplslsplspls i might either be offtab or i will feel super akward when talking normally in chat i get stressed super easily and i will not have a great time having small talk imsuper akward
 
-im usually with my chuddy sibling flowey @liveforitsake maybe sometiemes with an azzy cosplat sometimes frisk sometimes omega flowey wotever everythign i guess
+im usually with my chuddy sibling flowey liveforitsake maybe sometiemes with an azzy cosplat sometimes frisk sometimes omega flowey wotever everythign i guess
 
 ok?ok?okokokokok stream breathe by miss a ok ok ok
 
