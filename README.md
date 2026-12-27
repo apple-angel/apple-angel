@@ -6,6 +6,8 @@
 
 hihihi my names are exo avery and apple but you can freely call me by my cos
 
+𓎢𓎠𓎟𓎠𓎠𓎟𓎠𓎠𓎟𓎠𓎠𓎟𓎠𓎠𓎟𓎠𓎠𓎟𓎠𓎠𓎟𓎠𓎠𓎟𓎠𓎠𓎟𓎠𓎟𓎠𓎠𓎟𓎠𓎠𓎟𓎠𓎠𓎠𓎠𓎠𓎟𓎠𓎠𓎟𓎠𓎠𓎟𓎟𓎟𓎠𓎠𓎟𓎠𓎡
+
 speaking of cosplays im mostly chara which is 99% of the time maybe even 999%
 
 i am le asexual possibly aroace agender and idkwhat my gender preference is idont have time for thatok?ok my preffered pronouns are they/them hym/hyms apple/apples bun/bunnys ok PLS check my pronouns page its linked ok and also i am 16 from lithuania lithuaniamentioned eagle emoji
@@ -25,6 +27,8 @@ im usually with my chuddy sibling flowey liveforitsake maybe sometiemes with an 
 ok?ok?okokokokok stream breathe by miss a ok ok ok
 
 remember this is a wipok? ok ok ok im gonna stop now ok farewell
+
+𓎢𓎠𓎟𓎠𓎠𓎟𓎠𓎠𓎟𓎠𓎠𓎟𓎠𓎠𓎟𓎠𓎠𓎟𓎠𓎠𓎟𓎠𓎠𓎟𓎠𓎠𓎟𓎠𓎟𓎠𓎠𓎠𓎟𓎠𓎠𓎟𓎠𓎠𓎟𓎠𓎟𓎠𓎠𓎟𓎠𓎠𓎠𓎟𓎠𓎟𓎠𓎠𓎟𓎠𓎡
 
 <img width="2048" height="154" alt="image" src="https://github.com/user-attachments/assets/3466fbc6-d0db-472c-9657-9d2458482286" />
 
