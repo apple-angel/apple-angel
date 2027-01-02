@@ -7,6 +7,8 @@
 𓎢𓎠𓎟𓎠𓎠𓎟𓎠𓎠𓎟𓎠𓎠𓎟𓎠𓎠𓎟𓎠𓎠𓎟𓎠𓎠𓎟𓎠𓎠𓎟𓎠𓎠𓎟𓎠𓎟𓎠𓎠𓎟𓎠𓎠𓎟𓎠𓎠𓎠𓎠𓎠𓎟𓎠𓎠𓎟𓎠𓎠𓎟𓎟𓎟𓎠𓎠𓎟𓎠𓎡
 
 
+hihihihihi my names are exo avery and apple butyou can call me based off who im cosplaying
+
 i am le asexual possibly aroace agender and idkwhat my gender preference is idont have time for thatok?ok my preffered pronouns are they/them hym/hyms apple/apples bun/bunnys ok PLS check my pronouns page its linked ok and also i am 16 from lithuania lithuaniamentioned eagle emoji
 
 NO i am not a chara fictkin imprettysure NO im not a chara yumeshipper YES i am a huge chara fan YES i will slime you out if you erase nonbinary rep from chara (also frisk, napstablook, monsterkid and kris)
